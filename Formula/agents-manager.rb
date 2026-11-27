@@ -1,5 +1,5 @@
 class AgentsManager < Formula
-  desc "Web UI for Claude Code, Codex, Grok and Antigravity CLI agents running in herdr"
+  desc "Web UI for Claude Code, Codex, Grok, Antigravity CLIs and API advisors"
   homepage "https://github.com/Eden-Sun/agents-manager"
   license "MIT"
 
@@ -7,19 +7,19 @@ class AgentsManager < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.1.0/agents-managerd-v0.1.0-macos-arm64.tar.gz"
-      sha256 "0fa402a0bcabf6958a8de89c1b764a1337c21885188889cc9ecd7d6737cb926e"
+      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.2.0/agents-managerd-v0.2.0-macos-arm64.tar.gz"
+      sha256 "c92837f102eb0ef5a8135930b4e23af208f1d77ac52f2731c1c4c281ed265aa5"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.1.0/agents-managerd-v0.1.0-linux-x86_64.tar.gz"
-      sha256 "26eea65895c1a813d09e88f368ba206f7c47a6b9bdf4655572953842bcc3cbb2"
+      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.2.0/agents-managerd-v0.2.0-linux-x86_64.tar.gz"
+      sha256 "ec1cd3bd01d0ee0263e64d3fe881ca68d0c435d342ce721a6a93223f7943aa29"
     end
     on_arm do
-      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.1.0/agents-managerd-v0.1.0-linux-arm64.tar.gz"
-      sha256 "0b981bf8259460edadd2935b8c9b3ed24fdcefd823f0c09561211db3fbed627f"
+      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.2.0/agents-managerd-v0.2.0-linux-arm64.tar.gz"
+      sha256 "b42cb024a1d73a70f6ef34357a310b32968bc6cb7576a01e516ce07ec48634c4"
     end
   end
 
