@@ -7,19 +7,19 @@ class AgentsManager < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.3.1/agents-managerd-v0.3.1-macos-arm64.tar.gz"
-      sha256 "811eecadf1685d6a6861f76665cd3fb8d8be60d7c3a06f16f276e09882f836d1"
+      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.3.2/agents-managerd-v0.3.2-macos-arm64.tar.gz"
+      sha256 "9bd331ef0e518444a7d587340422a8862c0b40218edc595f508558008e465d92"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.3.1/agents-managerd-v0.3.1-linux-x86_64.tar.gz"
-      sha256 "902402fcc11bb5443399badfd1aec5f2e21d9b7f40497e44bb550d3b7f54efb7"
+      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.3.2/agents-managerd-v0.3.2-linux-x86_64.tar.gz"
+      sha256 "d68eba3b78f33ec5026596859f9f8189dd3fcb778b0d80ad34530e865b1f37da"
     end
     on_arm do
-      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.3.1/agents-managerd-v0.3.1-linux-arm64.tar.gz"
-      sha256 "1fb3bccbe4ff8f81408d5b087b182c804a77207c294381f5ac94554f718fc573"
+      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.3.2/agents-managerd-v0.3.2-linux-arm64.tar.gz"
+      sha256 "07fe0c3c4bc2c824fc231fd4b7bd55a94adafbd1082bd31ef5a174d0cfa1055e"
     end
   end
 
