@@ -1,26 +1,26 @@
 class AgentsManager < Formula
   desc "Web UI for Claude Code, Codex, Grok, Antigravity CLIs and API advisors"
   homepage "https://github.com/Eden-Sun/agents-manager"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   depends_on "herdr"
 
   on_macos do
     on_arm do
-      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.5.0/agents-managerd-v0.5.0-macos-arm64.tar.gz"
-      sha256 "3387d54dc7a85485116483c954fa8723a9890eaaf1ae556e70c5e83b9146f950"
+      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.6.0/agents-managerd-v0.6.0-macos-arm64.tar.gz"
+      sha256 "1930490db97a4099fefb0d64800153d8689abd4b8c664344f443bf075741e9ca"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.5.0/agents-managerd-v0.5.0-linux-x86_64.tar.gz"
-      sha256 "4508826f0c4e7893517375e1f50b9fad53e6461b4eb0292adf9904a5cd72a822"
+      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.6.0/agents-managerd-v0.6.0-linux-x86_64.tar.gz"
+      sha256 "eea2478c5e86969af6f4eb762919876a950b9938bd8c2dbc6ba000a83f0cf90a"
     end
     on_arm do
-      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.5.0/agents-managerd-v0.5.0-linux-arm64.tar.gz"
-      sha256 "be18a2d6052cfa7346dd9c25662cc6b2523fffaedb48d4e31ded84d21728d5d6"
+      url "https://github.com/Eden-Sun/agents-manager/releases/download/v0.6.0/agents-managerd-v0.6.0-linux-arm64.tar.gz"
+      sha256 "75e9c67d840b0182d9c45c48f166fc59afc83929bd36a7075cd6b094a32929a3"
     end
   end
 
@@ -41,8 +41,8 @@ class AgentsManager < Formula
   def caveats
     <<~EOS
       Upgrading from 0.3.2? Stop the service and back up your data first.
-      Upgrade directly to 0.5.0. Keep the automatic backup for rollback.
-      https://github.com/Eden-Sun/agents-manager/releases/tag/v0.5.0
+      Upgrade directly to 0.6.0. Keep the automatic backup for rollback.
+      https://github.com/Eden-Sun/agents-manager/releases/tag/v0.6.0
 
       Linux requires glibc 2.34 or newer.
       Start the daemon:
